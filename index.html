@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fantasy Korf - League Table</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Fantasy Korf</div>
+    <div class="links">
+      <a href="index.html" class="active">League</a>
+      <a href="players.html">Players</a>
+      <a href="squad.html">My Squad</a>
+      <a href="rules.html">Rules</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>League Table</h1>
+    <p class="subtitle">Fantasy Korfball National League Premier</p>
+
+    <div class="stats-grid" id="stats-grid">
+      <div class="stat-box">
+        <div class="value" id="stat-gameweek">-</div>
+        <div class="label">Gameweek</div>
+      </div>
+      <div class="stat-box">
+        <div class="value" id="stat-managers">-</div>
+        <div class="label">Managers</div>
+      </div>
+      <div class="stat-box">
+        <div class="value" id="stat-top-score">-</div>
+        <div class="label">Top Score</div>
+      </div>
+      <div class="stat-box">
+        <div class="value" id="stat-avg-score">-</div>
+        <div class="label">Average</div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Manager</th>
+          <th>GW Pts</th>
+          <th>Total Pts</th>
+        </tr>
+      </thead>
+      <tbody id="league-body">
+        <tr><td colspan="4" style="text-align:center; color: var(--text-dim); padding: 2rem;">
+          No league data yet. Waiting for the season to begin!
+        </td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/league.js"></script>
+</body>
+</html>

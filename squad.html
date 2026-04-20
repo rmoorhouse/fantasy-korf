@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fantasy Korf - My Squad</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Fantasy Korf</div>
+    <div class="links">
+      <a href="index.html">League</a>
+      <a href="players.html">Players</a>
+      <a href="squad.html" class="active">My Squad</a>
+      <a href="rules.html">Rules</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>My Squad</h1>
+    <p class="subtitle">View your selected players and their scores</p>
+
+    <div class="card">
+      <h2>Squad Selection</h2>
+      <p style="color: var(--text-dim); margin-bottom: 1rem;">
+        Submit your squad via the Google Form. Your 8 players (4 male + 4 female) will appear here once the season begins.
+      </p>
+      <a href="#" id="form-link" class="btn" style="display:inline-block; background:var(--accent); color:var(--bg); padding:0.5rem 1.5rem; border-radius:6px; font-weight:600;">
+        Pick Your Squad
+      </a>
+    </div>
+
+    <div id="squad-display" style="margin-top: 1.5rem;">
+      <table>
+        <thead>
+          <tr>
+            <th>Player</th>
+            <th>Team</th>
+            <th class="num">Goals</th>
+            <th class="num">Pts</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody id="squad-body">
+          <tr><td colspan="5" style="text-align:center; color: var(--text-dim); padding: 2rem;">
+            No squad selected yet. Use the form above to pick your team!
+          </td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/squad.js"></script>
+</body>
+</html>

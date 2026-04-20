@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fantasy Korf - Players</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Fantasy Korf</div>
+    <div class="links">
+      <a href="index.html">League</a>
+      <a href="players.html" class="active">Players</a>
+      <a href="squad.html">My Squad</a>
+      <a href="rules.html">Rules</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Player Stats</h1>
+    <p class="subtitle">All National League Premier players</p>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search players...">
+      <select id="team-filter">
+        <option value="">All Teams</option>
+      </select>
+      <select id="sort-by">
+        <option value="fantasy_pts">Fantasy Pts</option>
+        <option value="goals">Goals</option>
+        <option value="pts_per_game">Pts/Game</option>
+        <option value="price">Price</option>
+        <option value="appearances">Appearances</option>
+      </select>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Player</th>
+          <th>Team</th>
+          <th class="num">Goals</th>
+          <th class="num">Apps</th>
+          <th class="num">Pts</th>
+          <th class="num">Pts/G</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="players-body"></tbody>
+    </table>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/players.js"></script>
+</body>
+</html>
